@@ -1,0 +1,8 @@
+# compiled objects and default binary
+*.o
+a.out
+build/
+
+# editor files
+.vscode/
+*.swp
